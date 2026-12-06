@@ -6,11 +6,11 @@
 
 ## 🚀 Features
 
-- ⚡ Fast Grabbing
-- 🌍 Multi-Country Support
-- 📧 Advanced Email Collection
-- ♾ Unlimited Grabbing
-- 🌐 Supports Any Custom Domain
+- ⚡ Fast Grabbing.
+- 🌍 Multi-Country Support.
+- 📧 Advanced Email Collection.
+- ♾ Unlimited Grabbing.
+- 🌐 Supports Any Custom Domain.
 
 ## 🤝 Get in Touch
 
